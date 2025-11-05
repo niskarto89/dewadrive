@@ -1,0 +1,17 @@
+:root { --brand:#2563eb; }
+body{ font-family: Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial; background:#f7fafc; margin:0; color:#0f172a;}
+a{ color:var(--brand); text-decoration:none;}
+.container{ max-width:1100px; margin:0 auto; padding:24px;}
+.card{ background:#fff; border-radius:16px; box-shadow:0 10px 20px rgba(0,0,0,.05); padding:20px; margin-bottom:16px;}
+.btn{ display:inline-block; background:var(--brand); color:#fff; padding:10px 16px; border-radius:10px; border:none; cursor:pointer;}
+.btn.secondary{ background:#334155;}
+input,select{ padding:10px 12px; border:1px solid #e2e8f0; border-radius:10px; width:100%; box-sizing:border-box;}
+.row{ display:flex; gap:12px; align-items:center; flex-wrap:wrap;}
+.col{ flex:1 1 200px;}
+.grid{ display:grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap:12px;}
+.item{ border:1px solid #e2e8f0; padding:12px; border-radius:12px; background:#fff;}
+.badge{ padding:4px 8px; background:#eff6ff; color:#1d4ed8; border-radius:8px; font-size:12px;}
+.header{ display:flex; align-items:center; justify-content:space-between; gap:12px;}
+.nav{ display:flex; gap:8px; align-items:center;}
+.table{ width:100%; border-collapse:collapse;}
+.table th,.table td{ border-bottom:1px solid #e2e8f0; padding:10px; text-align:left;}
